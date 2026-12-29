@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "QuicBe Partner",
+    "slug": "quicbe-partner",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./public/assets/aistudio/logo_76014827.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./public/assets/aistudio/logo_76014827.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#073B0B"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "QuicBe Partner uses your location to set your store coordinates and delivery zone.",
+        "NSPhotoLibraryUsageDescription": "QuicBe Partner needs photo library access to upload your store logo, cover image, and product photos.",
+        "NSCameraUsageDescription": "QuicBe Partner needs camera access to capture product and storefront photos."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./public/assets/aistudio/logo_76014827.png",
+        "backgroundColor": "#073B0B"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./public/assets/aistudio/logo_76014827.png"
+    }
+  }
+}

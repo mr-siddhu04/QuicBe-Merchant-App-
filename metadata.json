@@ -1,0 +1,6 @@
+{
+  "name": "QuicBe Partner",
+  "description": "QuicBe Partner (QuicBe Merchant) Expo React Native app in plain JavaScript for managing non-food store onboarding, live orders, inventory, products, and operating hours with Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
